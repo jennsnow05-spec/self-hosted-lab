@@ -1,6 +1,9 @@
 # self-hosted-lab
 Building a self hosted infrastructure lab 
 
+## Try to familiarize the Github documentation Structure 
+### Heading, Bold Text, Code, Bullet point, Step and Check box
+
 # Main heading
 ## sub heading
 ### small heading
