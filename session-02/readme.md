@@ -14,7 +14,7 @@ Installed Ubuntu Server 24.04 on a VirtualBox VM and connected to it via SSH fro
 
 ## Server IP Address
 
-- IP:'192.168.0.58'
+- IP:'10.0.2.15'
 
 ## Commands I Ran
 
@@ -35,7 +35,7 @@ free -h
 
 Connected via SSH
 ```
-ssh labuser@192.168.0.58
+ssh labuser@10.0.2.15
 ```
 
 ## Obesrvation
